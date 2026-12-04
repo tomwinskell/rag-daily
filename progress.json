@@ -196,14 +196,14 @@
   },
   "pending": [
     {
-      "id": "code-003",
-      "assigned": "2026-12-02",
-      "carried": 1
+      "id": "ft-002",
+      "assigned": "2026-12-04",
+      "carried": 0
     },
     {
-      "id": "emb-004",
-      "assigned": "2026-12-02",
-      "carried": 1
+      "id": "geo-002",
+      "assigned": "2026-12-04",
+      "carried": 0
     }
   ],
   "history": [
@@ -447,12 +447,23 @@
         "code-003",
         "emb-004"
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "ids": [
+        "ft-002",
+        "geo-002"
+      ],
+      "skipped": [
+        "code-003",
+        "emb-004"
+      ]
     }
   ],
   "lastIngest": "2026-11-06",
   "dm": {
     "channel": "D09PMJJCFS8",
-    "ts": "1796301936.149449",
-    "date": "2026-12-03"
+    "ts": "1796388300.106179",
+    "date": "2026-12-04"
   }
 }
