@@ -196,14 +196,14 @@
   },
   "pending": [
     {
-      "id": "code-003",
-      "assigned": "2026-12-06",
-      "carried": 1
+      "id": "ft-001",
+      "assigned": "2026-12-08",
+      "carried": 0
     },
     {
-      "id": "geo-002",
-      "assigned": "2026-12-06",
-      "carried": 1
+      "id": "code-003",
+      "assigned": "2026-12-08",
+      "carried": 0
     }
   ],
   "history": [
@@ -483,12 +483,23 @@
         "code-003",
         "geo-002"
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "ids": [
+        "ft-001",
+        "code-003"
+      ],
+      "skipped": [
+        "code-003",
+        "geo-002"
+      ]
     }
   ],
   "lastIngest": "2026-11-06",
   "dm": {
     "channel": "D09PMJJCFS8",
-    "ts": "1796647492.685049",
-    "date": "2026-12-07"
+    "ts": "1796733886.722989",
+    "date": "2026-12-08"
   }
 }
