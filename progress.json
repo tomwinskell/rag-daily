@@ -196,14 +196,14 @@
   },
   "pending": [
     {
-      "id": "ft-001",
-      "assigned": "2026-12-08",
-      "carried": 1
+      "id": "rag-003",
+      "assigned": "2026-12-10",
+      "carried": 0
     },
     {
-      "id": "code-003",
-      "assigned": "2026-12-08",
-      "carried": 1
+      "id": "emb-004",
+      "assigned": "2026-12-10",
+      "carried": 0
     }
   ],
   "history": [
@@ -501,12 +501,23 @@
         "ft-001",
         "code-003"
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "ids": [
+        "rag-003",
+        "emb-004"
+      ],
+      "skipped": [
+        "ft-001",
+        "code-003"
+      ]
     }
   ],
   "lastIngest": "2026-11-06",
   "dm": {
     "channel": "D09PMJJCFS8",
-    "ts": "1796820293.352519",
-    "date": "2026-12-09"
+    "ts": "1796906699.955169",
+    "date": "2026-12-10"
   }
 }
